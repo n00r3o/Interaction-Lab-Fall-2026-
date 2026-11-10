@@ -1,0 +1,172 @@
+* {
+    box-sizing: border-box;
+}
+
+h1 {
+    font-size: 65px;
+    color: white;
+    position: fixed;
+    top: 0;
+    margin: 0;
+    font-family: 'Courier New', Courier, monospace
+}
+h2 {
+    font-size: 50px;
+    color: white;
+    position: fixed;
+    top: 0;
+    right: 20px;
+    margin: 0;
+    z-index: 4;
+    font-family: 'Courier New', Courier, monospace;
+}
+body {
+    margin: 0;
+    background-color: rgb(158, 157, 157);
+}
+
+.item-parent {
+    background-color: rgb(48, 48, 48);
+    display: flex;
+    width: 100%;
+}
+
+.left-column {
+    display: flex;
+    flex-direction: column;
+    flex: 6;
+}
+
+.item-child-1 {
+    height: 700px;
+    flex: none;
+    background-color: rgb(255, 102, 67);
+    color: rgb(103, 50, 12);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 300ms ease-in-out;
+}
+
+.item-child-5 {
+    height: 700px;
+    flex: none;
+    overflow: hidden;
+}
+
+img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.item-child-2{
+    background-color: rgb(145, 145, 145);
+    height: 300px;
+}
+.item-child-4{
+    background-color:rgb(255, 102, 67);
+}
+
+
+.right-column {
+    display: flex;
+    flex-direction: column;
+    flex: 2;
+}
+
+.item-child-2 {
+    min-height: 50vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+.item-child-3,
+.item-child-4 {
+    flex: 1;
+    min-height: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.bottom-row {
+    display: flex;
+    width: 100%;
+    height: 300px;
+
+}
+h1:hover,
+h2:hover,
+h3:hover {
+    color: black;
+    transition: all 400ms ease-in-out;
+    
+}
+
+.bottom-box {
+    flex: 1;
+    background-color: rgb(180, 180, 180);
+    border-right: 1px solid rgb(80, 80, 80);
+    padding: 10px;
+}
+
+
+.item-child-3,
+.item-child-4,
+.bottom-box {
+    transition: all 400ms ease-in-out;
+}
+
+
+.item-child-3:hover,
+.item-child-4:hover,
+.bottom-box:hover {
+    flex: 2;
+}
+
+
+.symbol1,
+.symbol2,
+.symbol3{
+    height: 500px;
+    width: 100%;
+    color: black;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    flex: 2;
+    font-size: 200px;
+    border: 1px solid rgb(80, 80, 80);
+
+}
+.symbol1:hover,
+.symbol2:hover,
+.symbol3:hover{ 
+    background-color: rgb(255, 102, 67);
+    transition:all;
+    transition-duration: 400ms;
+    transition-timing-function: ease-in-out;
+    color:white;
+    
+}
+
+.bottombottom{
+    background-color: rgb(158, 157, 157);
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    padding-top: 0px;
+    padding-bottom: 10px;
+    flex-direction: row;
+    height: 100vh;
+    
+}
+h3{
+font-size: 65px;
+    color: white;
+   margin: 0px;
+    font-family: 'Courier New', Courier, monospace
+}
