@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Generative Poster</title>
+	<style>
+        *{cursor: none;}
+		* {
+			box-sizing: border-box;
+			margin: 0;
+			padding: 0;
+            background-color: #492c54;
+		}
+
+		#poster {
+			display: grid;
+		}
+
+		.cell {
+			align-items: center;
+			display: flex;
+			justify-content: center;
+			overflow: hidden;
+            font-family: "dreaming-outloud-script";
+            font-weight: 400;
+            font-style: normal;
+            border-radius: 17px;
+
+		}
+        .cell:hover {
+            transform:scale(1.4); 
+            transition-property: transform;
+            transition-duration: 0.1s;
+            transition-timing-function: ease-in-out;}
+        
+	</style>
+    <link rel="stylesheet" href="https://use.typekit.net/hoz0slr.css">
+</head>
+
+<body>
+
+	<div id="poster"></div>
+
+	<script>
+		// --- PARAMETERS (change these!) ---
+		var columns = 100;
+		var rows = 100;
+		var cellSize = 74;
+		var colors = ["#8C489F", "#faf8cf", "#C3C3E5", "#443266", "#b061ad", "#c985c7"];
+		var words = ["★", "♡", "⟡", "❀", "⚞^..^⚟", "✦︎","meow"];
+		var textChance = 0.8;
+
+		// --- HELPER FUNCTIONS ---
+		function randomInt(min, max) {
+			return Math.floor(Math.random() * (max - min + 1)) + min;
+		}
+
+		function randomFrom(array) {
+			return array[Math.floor(Math.random() * array.length)];
+		}
+
+		// --- POSTER GENERATION ---
+		var poster = document.querySelector("#poster");
+		poster.style.gridTemplateColumns = "repeat(" + columns + ", " + cellSize + "px)";
+		poster.style.width = (columns * cellSize) + "px";
+
+		for (var row = 0; row < rows; row++) {
+			for (var col = 0; col < columns; col++) {
+				var div = document.createElement("div");
+				div.className = "cell";
+				div.style.backgroundColor = randomFrom(colors);
+				div.style.height = cellSize + "px";
+				div.style.width = cellSize + "px";
+
+				if (Math.random() < textChance) {
+					div.textContent = randomFrom(words);
+					div.style.color = randomFrom(colors);
+					div.style.fontSize = randomInt(17, 22) + "px";
+				}
+
+				poster.appendChild(div);
+			}
+		}
+	</script>
+
+</body>
+
+</html>

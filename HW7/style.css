@@ -1,0 +1,22 @@
+*{
+    margin: 0px
+}
+
+body {
+    background-color: black ;
+}
+h1{
+  color: #FFF;
+  text-shadow: 6px 6px 0 #4C4C4C;
+  -webkit-text-stroke-width: 2px;
+  -webkit-text-stroke-color: #000;
+  font-size: 130px;
+  line-height: 100%;
+  letter-spacing: 11px;
+  font-family: "Lobster", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  text-align: center;
+  position: sticky;
+
+}
