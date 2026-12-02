@@ -1,22 +1,214 @@
 *{
-    margin: 0px
+    margin: 0px;
+    padding: 0px;
 }
 
 body {
-    background-color: black ;
+    display: flex;
+  flex-direction: column; 
+  justify-content: center; 
+  margin: 10px; 
+  background: linear-gradient(#2b5c7c, #5eb9dd);
+gap: 10px;
+align-items: center;
+border: 7px solid #FFF;
+border-radius: 25px;
 }
 h1{
   color: #FFF;
-  text-shadow: 6px 6px 0 #4C4C4C;
+  text-shadow: 6px 6px #4C4C4C;
   -webkit-text-stroke-width: 2px;
   -webkit-text-stroke-color: #000;
-  font-size: 130px;
+  font-size: 115px;
   line-height: 100%;
   letter-spacing: 11px;
   font-family: "Lobster", sans-serif;
   font-weight: 400;
   font-style: normal;
   text-align: center;
-  position: sticky;
+   margin-top: -30px;
+   margin-bottom: -18px; 
+    z-index: 3;
+    top: 0px;
+}
+.musicians{
+  margin-bottom: -15px; 
+    font-size: 23px;
+display: flex;
+width: 700px;
+height: 50px;
+justify-content: center;
+align-items: center;
+border-radius: 65px;
+background: #FFFDF1;
+text-align: center;
+    z-index: 2;
+}
+.homepage{
+  display: flex;
+  flex-direction: row;
+  align-items: center;
 
 }
+
+.donmalcom {
+    padding-top: 30px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+h3{ 
+    color: #2b5c7c;
+   -webkit-text-stroke: 2px rgb(255, 255, 255); 
+    font-size: 40px;
+}
+.leftside,
+.rightside {
+    width: 100%;
+    min-width: 0;
+}
+
+.images {
+    display: grid;
+    grid-template-columns: 1fr 3fr 1fr;
+    gap: 30px;
+    align-items: center;
+    width: 100%;
+}
+.leftside {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    width: 230px;
+}
+
+.main {
+    position: relative;
+    width: 900px;
+    color: white;
+    font-size: 23px;
+    text-align: center;
+}
+
+.main-image {
+    width: 100%;
+    display: block;
+     object-fit: cover;
+}
+
+.main-video {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0;
+    transition: opacity 0.5s ease-in-out;
+    z-index: 2;
+}
+
+.main:hover .main-video {
+    opacity: 1;
+}
+.rightside {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    width: 230px;
+}
+.adela, .album {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 10px;
+}
+.side-image{
+  object-fit: cover;
+}
+.tamejennie .side-image {
+    width: 170px;
+    height: 160px;
+    object-fit: cover;
+}
+
+.harry .side-image {
+   width: 170px;
+    height: 160px;
+    object-fit: cover;
+}
+
+.zara .side-image {
+    width: 170px;
+    height: 160px;
+    object-fit: cover;
+  }
+.adela .side-image{
+  width: 210px;
+    height: 210px;
+}
+.album .side-image{
+  width: 210px;
+    height: 160px;
+}
+
+   .tamejennie, .harry, .zara, .adela, .album {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 10px;
+    color: white;
+    font-size: 12px;
+    min-width: 0;
+}
+.tamejennie,
+.harry,
+.zara {
+    position: relative;
+}
+
+.leftside-video {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0;
+    transition: opacity 0.5s ease-in-out;
+    z-index: 2;
+}
+.leftside-video {
+    width: 170px;
+    height: 160px;
+    object-fit: cover;
+}
+
+.tamejennie:hover .leftside-video,
+.harry:hover .leftside-video,
+.zara:hover .leftside-video {
+    opacity: 1;
+}
+
+/* .bottom{
+  display: flex;
+    flex-direction: row;
+    color: #FFF;
+}
+.getphysical .getdigital{
+  display:flexbox;
+  width: 50px;
+  height: 50px;
+  background-color: #000;
+}
+.bottom .bottom-image{
+  width: 170px;
+    height: 210px;
+}
+.get{
+  display: flex;
+    flex-direction: row;
+}
+*/
