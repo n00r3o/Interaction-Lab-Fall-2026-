@@ -14,111 +14,34 @@
         <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&family=Faculty+Glyphic&family=Lobster&family=MonteCarlo&family=Mountains+of+Christmas:wght@400;700&family=Petit+Formal+Script&family=Snowburst+One&display=swap" rel="stylesheet">
-    </head>
+<link rel="stylesheet" href="https://use.typekit.net/hoz0slr.css">
+<link rel="stylesheet" href="https://use.typekit.net/hoz0slr.css">    
+</head>
     <body>
+        <div class="main">
         <div class="musicians">
     <h2>MUSICIANS ON MUSICIANS</h2>
     </div>
+    <a href="https://www.rollingstone.com">
       <h1>Rolling stone</h1>
-      <div class="homepage">
-    <div class="donmalcom">
-
-        <h3>DON TOLOVER AND MALCOM TODD</h3>
-
-        <div class="images">
-            <div class="leftside">
-                <div class="tamejennie">
-            <img src="tame.webp" class="side-image">
-             <video class="leftside-video" muted loop playsinline>
-        <source src="Screen Recording 2026-11-24 at 5.48.36 PM.mov" type="video/mp4">
-    </video>
-            HOW JENNIE AND KEVIN PARKER’S CHANCE ENCOUNTER LED TO ONE OF THE YEAR’S BIGGEST HITS
-            </div>
-            <div class="harry">
-            <img src="harry.webp" class="side-image">
-            <video class="leftside-video" muted loop playsinline>
-        <source src="Screen Recording 2026-11-24 at 5.49.31 PM.mov" type="video/mp4">
-    </video>
-            THOM YORKE AND HARRY STYLES COME TOGETHER IN EPIC CONVERSATION
-            </div>
-            <div class="zara">
-            <img src="zara.webp" class="side-image">
-            <video class="leftside-video" muted loop playsinline>
-        <source src="Screen Recording 2026-11-24 at 5.50.16 PM.mov" type="video/mp4">
-    </video>
-            ROBYN AND ZARA LARSSON SOUND OFF IN STOCKHOLM
-            </div>
-            </div>
-            <div class="main">
-    <img src="don.png" class="main-image">
-
-    <video class="main-video" muted loop playsinline>
-        <source src="Screen Recording 2026-11-24 at 5.21.30 PM 2.mov" type="video/mp4">
-    </video>
-    TWO OF THE YEAR’S BIGGEST BREAKOUTS ON GOING VIRAL AND STAYING SANE
-</div>
-           <div class="rightside">
-        <div class="adela">
-            THE K-G BITCH BRINGS BROOKLYN STEEL TO ITS KNEES
-            <img src="adela.png" class="side-image">
-        
-        </div>
-
-        <div class="album">
-            FONTAINES D.C. MAKE DYSTOPIAN ROCK THAT HITS JUST RIGHT FOR DARK TIMES
-            <img src="album.png" class="side-image">
-        
-        </div>
-    </div>
-</div>
-
-</div>
-        
-        </div>
-
-
-    </div>
-</div>
+      </a>
       </div>
-     <!-- <div class="bottom">
-        <img src="cover.webp" class="bottom-image">
-        <div class="get"></div>
-        <div class="get physical">
-            GET THE MAGAZINE
-        </div>
-         <div class="get digital">
-            GET DIGITAL ACCESS
-            </div>
-        </div>
-      </div> -->
+      <div class="donmalcom">
+        <a href="article.html">
+            <h3>DON TOLIVER AND <br>
+            MALCOLM TODD <br>
+            TALK GOING VIRAL <br>
+            AND STAYING SANE</h3>
+        </a>
+            <h4>Both artists have had massive years, and they have a special connection via a well-placed sample. Now, they link up to talk about songwriting, fame, and how to tap into the right energy</h4>
+      </div>
+        <video autoplay muted loop playsinline id="myVideo">
+    <source src="donmalcom.mp4" type="video/mp4">
+</video>
+      
+     
        <script>
-const main = document.querySelector(".main");
-const video = document.querySelector(".main-video");
 
-main.addEventListener("mouseenter", () => {
-    video.play();
-});
-
-main.addEventListener("mouseleave", () => {
-    video.pause();
-    video.currentTime = 0;
-});
-const leftArticles = document.querySelectorAll(
-    ".tamejennie, .harry, .zara"
-);
-
-leftArticles.forEach(article => {
-    const video = article.querySelector(".leftside-video");
-
-    article.addEventListener("mouseenter", () => {
-        video.play();
-    });
-
-    article.addEventListener("mouseleave", () => {
-        video.pause();
-        video.currentTime = 0;
-    });
-});
 
 </script>
     </body>
