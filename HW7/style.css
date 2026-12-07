@@ -10,6 +10,7 @@ body {
   background-color: #2b5c7c;
   justify-content: center; 
   align-items: center;
+  transition: filter 0.8s ease-in-out;
 }
 .main{
 justify-content: center; 
@@ -29,6 +30,7 @@ body::before {
     );
     z-index: -1;
     pointer-events: none;
+    transition: filter 0.8s ease-in-out;
 }
 h1{
   color: #FFF;
@@ -110,4 +112,59 @@ h4{
   padding-top: 400px;
   width: 1700px;
   z-index: -2;
+}
+
+#psychedelicButton {
+    position: fixed;
+    top: 25px;
+    left: 40px;
+    z-index: 30;
+    width: 130px;
+    height: 130px;
+    border-style: double;
+    border-width: 10px;
+    background:  #FFFDF1;
+    color: black;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.psychedelic-overlay {
+    position: fixed;
+    z-index: 20;
+    pointer-events: none;
+
+
+}
+
+
+/* PSYCHEDELIC MODE */
+
+body.psychedelic-mode {
+    animation: colorShift 12s linear infinite;
+}
+
+
+
+body.psychedelic-mode h1,
+body.psychedelic-mode h2,
+body.psychedelic-mode h3,
+body.psychedelic-mode h4 {
+    text-shadow:
+        3px 0px #ff00aa,
+        -3px 0px #00eaff;
+}
+
+/* Coloured glow around images */
+
+body.psychedelic-mode img {
+    filter:
+        drop-shadow(5px 0px 0px #ff00aa)
+        drop-shadow(-5px 0px 0px #00eaff);
+}
+
+/* Subtle glow on videos */
+
+body.psychedelic-mode video {
+    filter: saturate(1.8) contrast(1.1);
 }
