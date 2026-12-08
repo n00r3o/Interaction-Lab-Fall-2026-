@@ -251,3 +251,111 @@ body {
     
 
 }
+
+.article-page {
+    color: #ffffff;
+    width: 85%;
+    max-width: 1100px;
+   margin: 10px auto;
+padding: 15px 45px;
+    box-sizing: border-box;
+    font-family: "caslonian-std-l", sans-serif;
+    transition: filter 0.8s ease-in-out;
+    transition: color 0.2s ease
+}
+
+.article-top {
+    display: flex;
+    justify-content: space-between;
+    font-size: 12px;
+    border-bottom: 1px solid #ffffff;
+    padding-bottom: 10px;
+    transition: filter 0.8s ease-in-out;
+    transition: color 0.2s ease
+}
+
+
+.article-subtitle {
+    margin-top: 30px;
+    text-align: center;
+    font-size: 43px;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+
+.article-content {
+    border-top: 1px solid #ffffff;
+    padding-top: 20px;
+    columns: 3;
+    column-gap: 30px;
+    column-rule: 1px solid #ffffff;
+    font-size: 17px;
+    line-height: 1.5;
+    text-align: justify;
+}
+.article-content p {
+    margin-bottom: 14px;
+}
+
+
+.article-content .intro::first-letter {
+    float: left;
+    font-size: 65px;
+    line-height: 0.8;
+    padding-right: 6px;
+}
+
+    
+.article-header {
+    text-align: center;
+    justify-content: center;
+    margin-bottom: 35px;
+}
+
+.article-header .musicians {
+    display: flex;
+    width: 700px;
+    height: 50px;
+     margin: -25px auto 0;
+    justify-content: center;
+    align-items: center;
+    border-radius: 65px;
+    background: #FFFDF1;
+    text-align: center;
+}
+
+.article-header .musicians h2 {
+    color: #000;
+    font-size: 43px;
+    margin: 0;
+}
+
+
+body.psychedelic-mode h1,
+body.psychedelic-mode h2,
+body.psychedelic-mode h3,
+body.psychedelic-mode h4,
+body.psychedelic-mode p,
+body.psychedelic-mode .article-subtitle,
+body.psychedelic-mode .endinfo {
+    text-shadow:
+        3px 0px #ff00aa,
+        -3px 0px #00eaff;
+}
+.endinfo a {
+    color: white;
+    text-decoration: none;
+    margin: 0 12px;
+}
+
+.endinfo a:hover {
+    color: #969696;
+}
+
+.article-content img {
+    width: 100%;
+    object-fit: cover;
+    margin: 15px 0;
+
+}
