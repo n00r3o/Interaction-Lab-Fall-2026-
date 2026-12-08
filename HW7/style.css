@@ -106,12 +106,14 @@ h4{
     font-size: 25px;
 }
 
-#myVideo {
-  position: fixed;
-  padding-left: 700px;
-  padding-top: 400px;
-  width: 1700px;
-  z-index: -2;
+
+#donvideo {
+    position: absolute;
+    top: 30px;
+    left: 0;
+    margin-left: 200px;
+    width: 1700px;
+    z-index: -2;
 }
 
 #psychedelicButton {
@@ -161,10 +163,91 @@ body.psychedelic-mode img {
     filter:
         drop-shadow(5px 0px 0px #ff00aa)
         drop-shadow(-5px 0px 0px #00eaff);
+        filter: saturate(1.8) contrast(1.1);
 }
 
 /* Subtle glow on videos */
 
 body.psychedelic-mode video {
     filter: saturate(1.8) contrast(1.1);
+}
+
+.on-repeat {
+    margin-top: 100px;
+    width: 100%;
+    max-width: 100vw;
+    box-sizing: border-box;
+    overflow: hidden;
+    padding: 70px ;
+    background-color: #102F4B;
+    position: relative;
+    z-index: 1;
+    align-self: stretch;
+}
+
+.artist-track {
+    display: flex;
+    gap: 35px;
+    width: 100%;
+    max-width: 100%;
+    overflow-x: auto;
+    overflow-y: hidden;
+    scroll-behavior: smooth;
+}
+
+.artist {
+    flex: 0 0 320px;
+    width: 320px;
+}
+
+.artist img {
+    display: block;
+    width: 100%;
+    height: 400px;
+    object-fit: contain;
+}
+
+.artist h3 {
+    font-family: "akhen-std-compressed", sans-serif;
+    font-size: 35px;
+    text-align: left;
+    margin-top: 15px;
+    color: white;
+}
+
+.artist p {
+    color: white;
+    font-family: "caslonian-std-l", sans-serif;
+    font-size: 18px;
+    margin-top: 8px;
+}
+
+.artist a {
+    color: white;
+}
+
+img{
+    transition: color 0.2s ease;
+}
+
+html {
+    overflow-x: hidden;
+}
+
+body {
+    overflow-x: hidden;
+    align-items: center;
+}
+
+.endinfo{
+    text-decoration: none;
+    display: flex;
+    color: #FFF;
+    align-items: center;
+    justify-content: center;
+    word-spacing: 40px;
+    margin-top: 70px;
+    font-size: 20px;
+    
+
 }
