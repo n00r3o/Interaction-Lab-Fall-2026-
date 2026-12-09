@@ -139,9 +139,6 @@ h4{
 
 }
 
-
-/* PSYCHEDELIC MODE */
-
 body.psychedelic-mode {
     animation: colorShift 12s linear infinite;
 }
@@ -157,7 +154,6 @@ body.psychedelic-mode h4 {
         -3px 0px #00eaff;
 }
 
-/* Coloured glow around images */
 
 body.psychedelic-mode img {
     filter:
@@ -166,7 +162,6 @@ body.psychedelic-mode img {
         filter: saturate(1.8) contrast(1.1);
 }
 
-/* Subtle glow on videos */
 
 body.psychedelic-mode video {
     filter: saturate(1.8) contrast(1.1);
